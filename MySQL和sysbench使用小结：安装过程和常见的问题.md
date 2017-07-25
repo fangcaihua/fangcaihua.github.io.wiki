@@ -301,7 +301,7 @@ Mysql服务停止不了，也启动不了。
 不行的话，看一下、/usr/local/mysql/data  该目录挂载点是否还有空间，没有的话，可能就启动不了，删除一个数据库，rm –r 。
 
 
-**（王明月导师）问题及修复：**
+**（wmy）问题及修复：**
 
 **Q1、** myclean="mysql --host $my_l_host -u root  --execute 'PURGE BINARY LOGS BEFORE now();'"
 mysql --host 102.20.20.105 -u root --execute 'PURGE BINARY LOGS BEFORE now();'
